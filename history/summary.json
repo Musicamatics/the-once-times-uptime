@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/times.ionce.xyz.ico",
     "slug": "the-once-times-1",
     "status": "down",
-    "uptime": "14.82%",
+    "uptime": "14.80%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 331,
+      "2027-01-02": 297,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -379,8 +380,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   },
   {
@@ -389,21 +389,22 @@
     "icon": "https://icons.duckduckgo.com/ip3/the-once-times.vercel.app.ico",
     "slug": "the-once-times-2",
     "status": "down",
-    "uptime": "80.08%",
+    "uptime": "79.99%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "54.82%",
-    "time": 1005,
-    "timeDay": 89,
-    "timeWeek": 71,
-    "timeMonth": 77,
-    "timeYear": 702,
+    "uptimeYear": "54.56%",
+    "time": 1003,
+    "timeDay": 146,
+    "timeWeek": 81,
+    "timeMonth": 81,
+    "timeYear": 695,
     "dailyMinutesDown": {
       "2026-01-28": 32,
       "2026-04-13": 124,
       "2026-05-30": 291,
-      "2027-01-01": 331,
+      "2027-01-02": 297,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -582,10 +583,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1812,
-    "timeDay": 1819,
-    "timeWeek": 1867,
-    "timeMonth": 1873,
+    "time": 1813,
+    "timeDay": 1985,
+    "timeWeek": 1885,
+    "timeMonth": 1884,
     "timeYear": 1739,
     "dailyMinutesDown": {}
   },
@@ -606,7 +607,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 331,
+      "2027-01-02": 297,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -969,8 +971,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   }
 ]
